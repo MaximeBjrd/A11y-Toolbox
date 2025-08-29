@@ -11,10 +11,9 @@ Ce repo a pour but de centraliser des **ressources, outils, snippets de code et 
 1. [Pourquoi l’accessibilité ?](#-pourquoi-laccessibilité-)
 2. [Audit & Vérification](#-audit--vérification)
 3. [Guides & Documentation](#-guides--documentation)
-4. [Snippets & Composants accessibles](#-snippets--composants-accessibles)
-5. [Outils d’automatisation](#-outils-dautomatisation)
-6. [Ressources de formation](#-ressources-de-formation)
-7. [Checklist rapide](#-checklist-rapide)
+4. [Outils d’automatisation](#-outils-dautomatisation)
+5. [Ressources de formation](#-ressources-de-formation)
+6. [Checklist rapide](#-checklist-rapide)
 
 ---
 
@@ -44,15 +43,6 @@ Ce repo a pour but de centraliser des **ressources, outils, snippets de code et 
 - [RGAA – Référentiel français](https://www.numerique.gouv.fr/publications/rgaa-accessibilite/)  
 - [Inclusive Components](https://inclusive-components.design/)
 - [Checklist A11Y Project](https://www.a11yproject.com/checklist/)  
-
----
-
-## 🧩 Snippets & Composants accessibles
-Exemples de code dans le dossier [`/snippets`](./snippets) :
-- Boutons accessibles  
-- Formulaires avec labels et messages d’erreur  
-- Modales avec gestion du focus  
-- Navigation clavier pour menus  
 
 ---
 
